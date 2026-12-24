@@ -1,0 +1,19 @@
+[package]
+name = "tideball"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license = "0BSD"
+publish.workspace = true
+
+[package.metadata.dev]
+targets = ["wasm32-unknown-unknown"]
+
+[lints]
+workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+sdk.workspace = true

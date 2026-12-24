@@ -1,0 +1,39 @@
+{
+  "build": {
+    "assets": 0,
+    "bytes": 5062209,
+    "cameras": 1,
+    "file": ".studio-cache/d298b668405a738c06127d179397242166acb7c46d7a7524a4a52d1c9ba079fa.level",
+    "hash": "d298b668405a738c06127d179397242166acb7c46d7a7524a4a52d1c9ba079fa",
+    "lamps": 0,
+    "objects": 100000,
+    "solids": 17
+  },
+  "elapsed_ms": 561.7949,
+  "private_bytes": 72654848,
+  "recent_logs": [
+    {
+      "event": "log",
+      "level": "game",
+      "text": "game    Goal at tick 89, Coral 2 Blue 0",
+      "tick": 89
+    }
+  ],
+  "resident_bytes": 76849152,
+  "summary": {
+    "event": "summary",
+    "failures": 0,
+    "resident_mb": 10.0,
+    "tables": {
+      "Ball": 3,
+      "Camera": 1,
+      "Label": 5,
+      "Match": 1,
+      "Striker": 1
+    },
+    "text": "640 ticks, 0.004 ms each (99 percent under 0.010 ms), 10 MB resident\nrows: Striker 1, Camera 1, Ball 3, Label 5, Match 1",
+    "tick_ms": 0.004,
+    "tick_ms_p99": 0.01,
+    "ticks": 640
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "fresh": {
+    "transfer": {
+      "fetched": 6736930,
+      "install_ms": 1400.5321,
+      "installed": "226f841f1af5c3a9d536d0c6fcc97802c0c4249112cf1bf250959b358b2c72ff-1",
+      "resumed": 0
+    },
+    "remote": 387,
+    "before_play_ms": 1400.5546,
+    "control": 2
+  },
+  "cached": {
+    "transfer": {
+      "fetched": 0,
+      "install_ms": 97.9752,
+      "installed": "226f841f1af5c3a9d536d0c6fcc97802c0c4249112cf1bf250959b358b2c72ff-1",
+      "resumed": 0
+    },
+    "remote": 73,
+    "before_play_ms": 97.9977,
+    "control": 3
+  },
+  "undo_verified": true,
+  "old_and_new_playable": true
+}
